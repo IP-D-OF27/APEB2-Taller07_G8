@@ -9,6 +9,7 @@ import java.util.Scanner;
 
 public class Ejercicio01_Figuras {
     public static void main(String[] args) {
+        //Figura 1
         int lim;
         Scanner tcl = new Scanner(System.in);
         System.out.println("Deme Limite: ");
@@ -21,6 +22,13 @@ public class Ejercicio01_Figuras {
             System.out.println("");
         }
     }
+    //Figura 2
+    
+    
+    
+    
+    
+    
     //AQUÍ AGREGUE TODO SU CÓDIGO...
 }
 
