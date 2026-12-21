@@ -33,7 +33,6 @@ Juan Vasquez promedio: 8,00 promedio cualitativo ?
 public class Ejercicio05_Promedios {
 
     public static void main(String[] args) {
-        Scanner tcl = new Scanner(System.in);
         double[] promedios = {10, 10, 9.1, 7, 6.1, 4, 8};
         String[] estudiantes = {"Kimberly Gonzalez", "Mark Hogan",
             "Teresa Martinez", "Julia Johnson", "Mark Cook",
